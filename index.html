@@ -1,42 +1,42 @@
-<!DOCTYPE html>
 <html lang="es">
+<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>LAEFE</title>
 
 <style>
+
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
+    padding: 0;
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 50% 15%, rgba(120, 0, 255, 0.25), transparent 35%),
+        radial-gradient(circle at 20% 80%, rgba(0, 150, 255, 0.15), transparent 30%),
+        linear-gradient(180deg, #050505 0%, #000000 100%);
+    font-family: 'Arial', sans-serif;
     color: white;
-    text-align: center;
-    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.9)),
-    url('https://i.postimg.cc/65mG18PS/IMAGEN_FONDO.png');
-    background-size: cover;
-    background-position: center;
 }
 
-/* CONTENEDOR */
 .container {
     max-width: 400px;
     margin: auto;
     padding: 20px;
+    text-align: center;
 }
 
-/* PERFIL */
 .profile {
     width: 120px;
     height: 120px;
     border-radius: 50%;
-    background-image: url('https://i.postimg.cc/65mG18PS/IMAGEN_FONDO.png');
+    background-image: url('https://i.postimg.cc/Z0zywTT6/FOTO-PERFIL.png');
     background-size: cover;
     background-position: center;
     margin: 20px auto;
     border: 3px solid white;
 }
 
-/* TITULOS */
 h1 {
     font-size: 30px;
     letter-spacing: 2px;
@@ -52,7 +52,6 @@ h1 {
     margin-bottom: 20px;
 }
 
-/* BOTON PRINCIPAL */
 .main-btn {
     display: block;
     background: white;
@@ -62,7 +61,7 @@ h1 {
     text-decoration: none;
     font-weight: bold;
     margin: 20px 0;
-    transition: 0.3s;
+    transition: .3s;
 }
 
 .main-btn:hover {
@@ -70,31 +69,24 @@ h1 {
     transform: scale(1.05);
 }
 
-/* REDES */
 .link {
     display: block;
-    background: rgba(0,0,0,0.6);
+    background: rgba(0,0,0,.6);
     padding: 12px;
     margin: 8px 0;
     text-decoration: none;
     color: white;
     border-radius: 10px;
-    transition: 0.3s;
+    transition: .3s;
 }
 
 .link:hover {
     box-shadow: 0 0 15px white;
 }
 
-/* ICONOS */
-.icon {
-    margin-right: 8px;
-}
-
-/* TRACK */
 .track {
     margin-top: 30px;
-    transition: 0.3s;
+    transition: .3s;
 }
 
 .track:hover {
@@ -111,7 +103,6 @@ h1 {
     font-weight: bold;
 }
 
-/* BOTONES */
 .buttons {
     margin-top: 8px;
 }
@@ -125,7 +116,7 @@ h1 {
     font-size: 12px;
     border: 1px solid #aaa;
     color: white;
-    transition: 0.3s;
+    transition: .3s;
 }
 
 .btn:hover {
@@ -133,22 +124,6 @@ h1 {
     background: white;
     color: black;
 }
-
-/* LANZAMIENTO */
-.release {
-    margin-top: 30px;
-    padding: 15px;
-    border: 1px solid #444;
-    border-radius: 12px;
-    background: rgba(0,0,0,0.5);
-    animation: glow 2s infinite alternate;
-}
-
-@keyframes glow {
-    from { box-shadow: 0 0 5px #fff; }
-    to { box-shadow: 0 0 20px #fff; }
-}
-
 </style>
 
 </head>
@@ -163,59 +138,70 @@ h1 {
 <div class="subtitle">Artista argentino</div>
 <div class="desc">Escuchá lo nuevo y seguime en mis redes 🔥</div>
 
-<a class="main-btn" href="https://open.spotify.com/track/0oqGgEBgHXMIbIQPbNACpl">
-🔥 ESCUCHAR AHORA
+<a class="main-btn" href="LINK_SPOTIFY_X_SI_MAÑANA_NO_ESTOY">
+🔥 PROXIMO LANZMAIENTO PRONTO 💿
 </a>
 
-<!-- REDES -->
 <a class="link" href="https://www.instagram.com/laefebaby">📸 Instagram</a>
 <a class="link" href="https://www.tiktok.com/@laefebaby">🎵 TikTok</a>
-<a class="link" href="https://youtube.com/@laefebaby">▶️ YouTube</a>
-<a class="link" href="https://open.spotify.com/artist/74Ug2q2yffTsVfFI89uzyn">🎧 Spotify</a>
+<a class="link" href="https://youtube.com/@laefebaby">🔴 YouTube</a>
+<a class="link" href="https://open.spotify.com/artist/74Ug2q2yffTsVfFI89uzyn">🟢 Spotify</a>
 <a class="link" href="https://music.apple.com/ar/artist/laefe/1837393448">🍎 Apple Music</a>
 
-<!-- LANZAMIENTO -->
-<div class="release">
-💿 PRÓXIMO LANZAMIENTO  
-<br><strong>PRONTO</strong>
-</div>
+<!-- NUEVO LANZAMIENTO -->
 
-<!-- TRACKS -->
+<div class="track">
+<img src="https://i.postimg.cc/VN0mkXqK/PORTADA-ESTRENO.png">
+<div class="track-title">X SI MAÑANA NO ESTOY</div>
+
+<div class="buttons">
+<a class="btn" href="https://youtu.be/rw-ut1D16xs">🔴 YouTube</a>
 
 <div class="track">
 <img src="https://i.postimg.cc/5NRFkXrK/IMAGEN_DISCO.png">
 <div class="track-title">LA DISCO</div>
+
 <div class="buttons">
-<a class="btn" href="https://open.spotify.com/track/0oqGgEBgHXMIbIQPbNACpl">🎧 Spotify</a>
-<a class="btn" href="https://youtu.be/ROhxQ8eSQk4">▶️ YouTube</a>
+<a class="btn" href="https://open.spotify.com/track/0oqGgEBgHXMIbIQPbNACpl">🟢 Spotify</a>
+<a class="btn" href="https://youtu.be/ROhxQ8eSQk4">🔴 YouTube</a>
 </div>
 </div>
 
 <div class="track">
 <img src="https://i.postimg.cc/bNB2FZ55/IMG_2640.png">
 <div class="track-title">HACERLO EASY</div>
+
 <div class="buttons">
-<a class="btn" href="https://open.spotify.com/track/5DgAp0lz4a0koZpbmZByt1">🎧 Spotify</a>
-<a class="btn" href="https://youtu.be/8Tl_hAqsBdA">▶️ YouTube</a>
+<a class="btn" href="https://open.spotify.com/track/5DgAp0lz4a0koZpbmZByt1">🟢 Spotify</a>
+<a class="btn" href="https://youtu.be/8Tl_hAqsBdA">🔴 YouTube</a>
 </div>
 </div>
 
 <div class="track">
 <img src="https://i.postimg.cc/15jNY8dj/IMG_2641.png">
 <div class="track-title">COMO ANTES RMX</div>
+
 <div class="buttons">
-<a class="btn" href="https://youtu.be/5VwMLGbNy0E">▶️ YouTube</a>
+<a class="btn" href="https://youtu.be/5VwMLGbNy0E">🔴 YouTube</a>
 </div>
 </div>
 
 <div class="track">
 <img src="https://i.postimg.cc/TY4WHKsg/IMAGEN_JOSEANDO.png">
 <div class="track-title">VIVIMOS JOSEANDO</div>
+
 <div class="buttons">
-<a class="btn" href="https://youtu.be/RdCwOyrBqxU">▶️ YouTube</a>
+<a class="btn" href="https://youtu.be/RdCwOyrBqxU">🔴 YouTube</a>
 </div>
 </div>
 
+</div>
+<footer style="margin-top:40px;padding:20px;border-top:1px solid rgba(255,255,255,.15);color:#aaa;font-size:13px;">
+    © 2026 LAEFE · Todos los derechos reservados.<br>
+    BTL Records
+</footer>
+</body>
+</html>
 </div>
 
 </body>
